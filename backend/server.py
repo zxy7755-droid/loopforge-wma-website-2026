@@ -4,8 +4,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 
 def health():
-    # Seeded gap: the health endpoint does not report a healthy service yet.
-    return {"status": "unavailable"}
+    return {"status": "ok"}
 
 
 def route(path):
